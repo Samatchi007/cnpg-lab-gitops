@@ -14,7 +14,7 @@ spec:
   postgresql:
     parameters:
       wal_level: "replica"
-      max_wal_size: "1GB"
+      max_wal_size: "2GB"
       min_wal_size: "80MB"
       checkpoint_timeout: "5min"
       checkpoint_completion_target: "0.9"
